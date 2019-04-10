@@ -10,7 +10,7 @@ UML Diagram:
 
 ![UML][]
 
-[Narrative](https://github.com/tenniskonig/Dokumentation/blob/master/ActivityDiagram_CreateHighscore.png):
+[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/feature/calculateHighscore.feature):
 ```gherkin 
 Feature: calculateHighscore
 
@@ -41,7 +41,7 @@ n/a
 
 ## 6. Extension Points
 
-You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
+You can find our SRS here: [Wiki-Home](https://github.com/tenniskonig/Dokumentation/wiki)
 
-[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateHighscore.png "UML Diagram"
-[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewHighscores/Highscore.png "Mockup"
+[UML]: https://github.com/tenniskonig/Dokumentation/blob/master/ActivityDiagram_CreateHighscore.png "UML Diagram"
+[MUP]: https://github.com/tenniskonig/Dokumentation/blob/master/use-case_mockup/viewHighscores/Highscore.png"Mockup"
