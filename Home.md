@@ -89,7 +89,7 @@ of the product are documented in the use case diagram (Overall Description).
 
 | Blog   | <https://tenniskoenig.blogspot.com/>       |
 |--------|--------------------------------------------|
-| GitHub | <https://github.com/Marv1104/Tenniskoenig> |
+| GitHub | <https://github.com/tenniskonig> |
 
 ## 1.5 Overview
 
