@@ -26,7 +26,7 @@ The scope of this SAS is to show the architecture of our Tenniskönig webapp. Th
 
 ## References
 
-[Unser Blog](http://tenniskoenig.blogspot.com/)
+[Unser Blog](https://tenniskoenig.blogspot.com/)
 
 ## Overview
 
@@ -35,7 +35,7 @@ This Document contains information about our software architecture. In more deta
 # Architectural Representation
 
 In our webapplication we are using the MVC-Pattern:
-![MVC](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/MVC.png)
+![MVC](https://github.com/tenniskonig/Dokumentation/blob/master/MVC.png)
 
 # Architectural Goals and Constraints
 
@@ -44,14 +44,14 @@ tbd
 # Use-Case View
 
 In this section you can have a look at our overall Use-Case Diagram:
-![UseCaseView](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagram.png)
+![UseCaseView](https://github.com/tenniskonig/Dokumentation/blob/master/Use_Case_Diagram.png)
 
 ## Use-Case Realizations
 tbd
 
 # Logical View
 
-![ClassDiagram](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ClassDiagram.svg)
+![ClassDiagram](https://github.com/tenniskonig/Dokumentation/blob/master/ClassDiagram.svg)
 
 ## Overview
 
@@ -85,7 +85,7 @@ n/a
 
 Here you can see our Entity-Relationship model:
 
-![ERM-Diagram](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ErmDiagram.PNG)
+![ERM-Diagram](https://github.com/tenniskonig/Dokumentation/blob/master/ErmDiagram.PNG)
 
 # Size and Performance
 
