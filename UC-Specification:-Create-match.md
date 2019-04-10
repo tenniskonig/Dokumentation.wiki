@@ -85,9 +85,9 @@ The main preconditions for this use case are:
 If a match has been added it must be added with the server.
 ## 6. Extension Points
 
-You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
+You can find our SRS here: [Wiki-Home](https://github.com/tenniskonig/Dokumentation/wiki)
 
-[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateMatch.png "UML Diagram"
-[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/enter%20match/EnterMatch.png "Mockup"
-[MUPADULT]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/enter%20match/EnterMatchAdult.png "MUP"
-[MUPTEAM]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/enter%20match/EnterMatchDouble.png "MUP"
+[UML]: https://github.com/tenniskonig/Dokumentation/blob/master/ActivityDiagram_CreateMatch.png "UML Diagram"
+[MUP]: https://github.com/tenniskonig/Dokumentation/blob/master/use-case_mockup/enter%20match/EnterMatch.png "Mockup"
+[MUPADULT]: https://github.com/tenniskonig/Dokumentation/blob/master/use-case_mockup/enter%20match/EnterMatchAdult.png "MUP"
+[MUPTEAM]: https://github.com/tenniskonig/Dokumentation/blob/master/use-case_mockup/enter%20match/EnterMatchDouble.png "MUP"
