@@ -87,13 +87,13 @@ of the product are documented in the use case diagram (Overall Description).
 ## 1.4 References
 
 
-| Blog   | <https://tenniskoenig.blogspot.com/>       |
-|--------|--------------------------------------------|
-| GitHub-Organization | <https://github.com/tenniskonig> |
-|--------|--------------------------------------------|
-|Backend-Repository | <https://github.com/tenniskonig/backend> |
-|--------|--------------------------------------------|
-|Frontend-Repository | <https://github.com/tenniskonig/frontend> |
+| Blog                | <https://tenniskoenig.blogspot.com/>       |
+|---------------------|--------------------------------------------|
+| GitHub-Organization | <https://github.com/tenniskonig>           |
+|---------------------|--------------------------------------------|
+|Backend-Repository   | <https://github.com/tenniskonig/backend>   |
+|---------------------|--------------------------------------------|
+|Frontend-Repository  | <https://github.com/tenniskonig/frontend>  |
 
 ## 1.5 Overview
 
