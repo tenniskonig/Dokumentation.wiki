@@ -92,6 +92,7 @@ of the product are documented in the use case diagram (Overall Description).
 | GitHub-Organization | <https://github.com/tenniskonig>           |
 |Backend-Repository   | <https://github.com/tenniskonig/backend>   |
 |Frontend-Repository  | <https://github.com/tenniskonig/frontend>  |
+|Documentation | <https://github.com/tenniskonig/Dokumentation>|
 
 ## 1.5 Overview
 
