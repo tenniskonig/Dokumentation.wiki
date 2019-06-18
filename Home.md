@@ -155,7 +155,7 @@ needed as the website is more self-explanatory.
 
 ## 3.3 Reliability 
 
-(tbd)
+(n/a)
 
 ## 3.4 Performance
 
@@ -208,7 +208,7 @@ where users can find information.
 
 ### 3.9.2 Hardware Interfaces
 
-(tbd)
+(n/a)
 
 ### 3.9.3 Software Interfaces
 
