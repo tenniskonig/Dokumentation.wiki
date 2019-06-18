@@ -224,7 +224,7 @@ with the unencrypted connection over HTTP.
 ### 3.10 Licensing Requirements
 
 
-(tbd)
+(n/a)
 
 ### 3.11 Legal, Copyright, and Other Notices
 
@@ -259,6 +259,6 @@ far as possible:
 
 # 4. Supporting Information
 
-(tbd)
+(n/a)
 
 
